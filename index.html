@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zaya Dance Holiday · Ölüdeniz, Liberty Lykia</title>
+  <meta name="description" content="Zaya Dance Holiday: Ölüdeniz Liberty Lykia'da dört gün salsa, bachata, kizomba ve zouk. Workshoplar, gece partileri ve her şey dahil konaklama paketleri.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zaya Dance Holiday">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:url" content="https://zaya-dance-holiday.netlify.app/">
+  <meta property="og:title" content="Zaya Dance Holiday · 22–26 Nisan 2027">
+  <meta property="og:description" content="Ölüdeniz, Liberty Lykia'da 4 gün dans tatili. Workshoplar, Latin Nights ve her şey dahil konaklama.">
+  <meta property="og:image" content="https://zaya-dance-holiday.netlify.app/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zaya Dance Holiday · Ölüdeniz'de dans tatili, 22–26 Nisan 2027">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://zaya-dance-holiday.netlify.app/assets/og.jpg">
+  <meta name="theme-color" content="#08090B">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/zy-orange.svg">
+  <!-- Apple cihazlarda SF Pro kullanılır; diğerlerinde en yakın karşılığı Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
+  <link rel="stylesheet" href="styles.css?v=1796306124">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a href="#top" class="lockup" aria-label="Zaya Dance Holiday ana sayfa"><img class="lockup__mark" src="assets/brand/zy-orange.svg" alt="" width="52" height="24"><span class="lockup__text">ZAYA<span>DANCE HOLIDAY</span></span></a>
+    <nav class="nav__links" id="navLinks" aria-label="Ana menü">
+      <a href="#festival">Festival</a>
+      <a href="#sanatcilar">Sanatçılar</a>
+      <a href="#jack-and-jill">Jack &amp; Jill</a>
+      <a href="#paketler">Paketler</a>
+      <a href="#mekan">Mekân</a>
+      <a href="#sss">SSS</a>
+    </nav>
+    <a href="#paketler" class="btn btn--red btn--sm nav__cta">Bilet al</a>
+    <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <!-- ============ GİRİŞ ============ -->
+  <section class="hero" id="top">
+    <video class="hero__bg" id="heroBg" autoplay muted loop playsinline preload="auto" poster="assets/img/festival-hero-poster.jpg" aria-hidden="true">
+      <source src="assets/video/festival-hero.mp4?v=1202215632" type="video/mp4">
+    </video>
+    <div class="hero__shade" aria-hidden="true"></div>
+    <figure class="hero__reel" aria-label="Zaya Dance Holiday tanıtım videosu">
+      <video id="heroReel" autoplay muted loop playsinline preload="auto" poster="assets/img/festival-hero-poster.jpg">
+        <source src="assets/video/festival-hero.mp4?v=1202215632" type="video/mp4">
+      </video>
+    </figure>
+    <div class="wrap hero__inner">
+      <p class="hero__when hero__in" style="--d:.1s"><span class="hero__date" data-f="dates"></span></p>
+      <h1 class="hero__title">
+        <span class="hero__line"><span>Ölüdeniz'de</span></span>
+        <span class="hero__line hero__line--red"><span>dans tatili.</span></span>
+      </h1>
+      <p class="hero__sig hero__in" style="--d:.7s">Gündüz öğren, <em>gece dans et.</em></p>
+      <div class="hero__cta hero__in" style="--d:.85s">
+        <a href="#paketler" class="btn btn--red">Paketleri gör <i class="ne" aria-hidden="true"></i></a>
+        <a href="#geceler" class="btn btn--glass">Geceleri gör</a>
+      </div>
+    </div>
+    <div class="hero__place hero__in" style="--d:1s"><i aria-hidden="true"></i><span><b data-f="venue"></b>Ölüdeniz · Fethiye</span></div>
+    <div class="hero__cd hero__in" style="--d:1.1s" aria-label="Festivale kalan süre"><p>Festivale kalan</p><span><b data-cd="d">000</b>gün</span><span><b data-cd="h">00</b>saat</span><span><b data-cd="m">00</b>dakika</span><span><b data-cd="s">00</b>saniye</span></div>
+  </section>
+
+  <!-- ============ FESTİVAL ============ -->
+  <section class="sec sec--light" id="festival">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">Zaya Dance Holiday 2027</p>
+          <h2 class="h2 reveal">Dört gün dans.<span>Bir tatil kadar huzur.</span></h2>
+        </div>
+        <div class="head__aside reveal">
+          <p>Liberty Lykia’da dört gece boyunca bir aradayız. Workshoplar, partiler ve konaklama aynı otelde. Derslerin arasında denize girebilir, havuzda vakit geçirebilir ya da dinlenebilirsin.</p>
+          <a href="#paketler" class="chev">Paketleri gör</a>
+        </div>
+      </div>
+      <div class="mz reveal" id="gal"></div>
+      <ul class="stats reveal" id="stats"></ul>
+    </div>
+  </section>
+
+  <!-- ============ SANATÇILAR ============ -->
+  <section class="sec sec--white" id="sanatcilar">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">Line-up</p>
+          <h2 class="h2 reveal">Sanatçılar, eğitmenler ve DJ’ler.<span>Yeni isimler her hafta.</span></h2>
+        </div>
+        <div class="head__aside reveal">
+          <p>Hepsi dört gün boyunca seninle aynı otelde.</p>
+          <button class="chev chev--btn" type="button" data-all>Tüm kadro <span id="artistCount"></span></button>
+        </div>
+      </div>
+      <div class="lineup" id="lineup"></div>
+    </div>
+  </section>
+
+  <!-- ============ BİR FESTİVAL GÜNÜ ============ -->
+  <section class="tl" id="gun" aria-label="Bir festival günü">
+    <div class="tl__bg" id="tlBg" aria-hidden="true"></div>
+    <div class="tl__shade" aria-hidden="true"></div>
+    <div class="wrap tl__inner">
+      <div>
+        <p class="eyebrow eyebrow--light">Sabahtan sabaha</p>
+        <h2 class="h2 h2--light">Festivalde bir gün.<span>Sabah ders, akşam parti.</span></h2>
+        <p class="tl__desc" id="tlDesc"></p>
+      </div>
+      <div class="tl__steps" id="tlSteps" role="tablist" aria-label="Günün saatleri"></div>
+    </div>
+  </section>
+
+  <!-- ============ PİSTTEN KARELER ============ -->
+  <section class="sec sec--light reels" id="kareler">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">Instagram’dan</p>
+          <h2 class="h2 reveal">Pistten birkaç an</h2>
+        </div>
+        <div class="head__aside reveal">
+          <p>Festival anları Instagram'dan. Videoya dokun, tam ekran izle.</p>
+        </div>
+      </div>
+    </div>
+    <div class="rc swiper" id="rc" aria-roledescription="carousel" aria-label="Festival videoları"><div class="swiper-wrapper" id="rcRail"></div></div>
+    <div class="rc__ctrl"><div class="lrow__nav"><button type="button" data-rc="-1" aria-label="Önceki video"></button><button type="button" data-rc="1" aria-label="Sonraki video"></button></div></div>
+    <div class="wrap rc__follow reveal">
+      <a class="btn btn--line" id="rcFollow" target="_blank" rel="noopener noreferrer">Instagram'da takip et <i class="ne" aria-hidden="true"></i></a>
+    </div>
+  </section>
+
+  <!-- Tam ekran Reels izleyici -->
+  <div class="rv" id="rv" hidden role="dialog" aria-modal="true" aria-label="Festival videoları, tam ekran">
+    <div class="rv__feed" id="rvFeed"></div>
+    <button class="rv__close" id="rvClose" type="button" aria-label="Kapat"></button>
+    <div class="rv__nav"><button type="button" data-rv="-1" aria-label="Önceki"></button><button type="button" data-rv="1" aria-label="Sonraki"></button></div>
+  </div>
+
+  <!-- ============ PROGRAM ============ -->
+  <section class="sec sec--white" id="program" hidden>
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">Workshop programı · <span data-f="dates"></span></p>
+          <h2 class="h2 reveal">Workshop programı.<span>Dersini seç, takvimine ekle.</span></h2>
+        </div>
+        <div class="head__aside reveal">
+          <p>Katılmak istediğin dersleri kalple işaretle. Seçtiklerini telefonunun takvimine ekleyebilirsin.</p>
+        </div>
+      </div>
+      <div class="ptabs reveal" id="days" role="tablist" aria-label="Festival günleri"></div>
+      <div class="pctrl reveal">
+        <label class="psearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="pSearch" type="search" placeholder="Sanatçı veya workshop ara" aria-label="Sanatçı veya workshop ara" autocomplete="off"></label>
+        <button class="pbtn" type="button" id="pCal" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4m8-4v4"/></svg>Takvime ekle</button>
+        <button class="pbtn" type="button" id="pFav" aria-pressed="false"><span aria-hidden="true">♡</span> Programım <b id="pFavN" hidden>0</b></button>
+      </div>
+      <ul class="lvl-legend reveal" aria-label="Seviye renkleri">
+        <li class="lv-all">Tüm / açık seviye</li><li class="lv-beg">Başlangıç</li><li class="lv-mid">Orta</li><li class="lv-adv">İleri</li>
+      </ul>
+      <div class="pday"><h3 id="pDayTitle"></h3><p id="pCount" role="status" aria-live="polite"></p></div>
+      <div class="plist" id="timetable" role="tabpanel"></div>
+      <p class="pfine">Programda değişiklik olabilir. Tüm saatler Türkiye saatiyle (GMT+3).</p>
+    </div>
+  </section>
+
+  <!-- ============ LATIN NIGHTS ============ -->
+  <section class="sec sec--dark latin" id="geceler">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow eyebrow--light reveal">Latin Nights</p>
+          <h2 class="h2 h2--light reveal">Dört gece.<span>Dört farklı dress code.</span></h2>
+        </div>
+        <div class="head__aside reveal"><p>Her gece Balo Salonu'nda, sabaha kadar.</p></div>
+      </div>
+      <div class="ncards-sw swiper" id="nightSw"><div class="ncards swiper-wrapper" id="nightCards"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ GÜNDÜZ AKTİVİTELERİ ============ -->
+  <section class="sec sec--white acts" id="aktiviteler">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">Gündüzleri</p>
+          <h2 class="h2 reveal">Derslerin arasında.<span>Havuz, voleybol, futbol.</span></h2>
+        </div>
+        <div class="head__aside reveal"><p>Programda havuz partileri, voleybol ve futbol da var. Takımınla gelebilir ya da tek başına başvurabilirsin.</p></div>
+      </div>
+      <div class="acts__grid">
+        <article class="act reveal"><img src="assets/img/pool-parties.jpg" alt="Pool Parties afişi" loading="lazy" decoding="async">
+          <div class="act__body"><p class="act__k">Havuz başında</p><h3>Pool Parties</h3><p>DJ havuz başında, dans suyun kenarında. Gündüzleri güneşin altında sosyal dans.</p></div></article>
+        <article class="act reveal" style="transition-delay:80ms"><img src="assets/img/volleyball.webp?v=1202215928" alt="Voleybol turnuvası afişi" loading="lazy" decoding="async">
+          <div class="act__body"><p class="act__k">5 kişilik takımlar</p><h3>Voleybol turnuvası</h3><p>Plajda, gün batımına karşı. Maç günü ve saati duyurulacak.</p><a class="btn btn--line btn--sm" data-href="whatsapp" href="#">Takım kaydı</a></div></article>
+        <article class="act reveal" style="transition-delay:160ms"><img src="assets/img/football.webp?v=1202215928" alt="Futbol turnuvası afişi" loading="lazy" decoding="async">
+          <div class="act__body"><p class="act__k">6 kişilik takımlar</p><h3>Futbol turnuvası</h3><p>Otelin halı sahasında, akşam ışıkları altında. Maç günü ve saati duyurulacak.</p><a class="btn btn--line btn--sm" data-href="whatsapp" href="#">Takım kaydı</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JACK & JILL ============ -->
+  <section class="sec sec--light jj" id="jack-and-jill">
+    <div class="wrap">
+      <div class="jj__grid">
+        <div>
+          <p class="eyebrow reveal">Dans yarışması</p>
+          <h2 class="jj__title reveal">Jack <span>&amp;</span> Jill</h2>
+          <p class="jj__when reveal" id="jjWhen"></p>
+          <p class="jj__lead reveal">Partnerini kura belirler, müziği DJ seçer. Doğaçlama, bağlantı ve müzikalite yarışıyor; amatör ve profesyonel iki kategori.</p>
+        </div>
+        <div class="jj__card reveal">
+          <p class="jj__k">Kayıt <b id="jjApp"></b> uygulamasından</p>
+          <p class="jj__dl" id="jjDeadline"></p>
+          <div class="jj__stores">
+            <a class="btn btn--dark btn--sm" id="jjIos" href="#" target="_blank" rel="noopener">App Store</a>
+            <a class="btn btn--dark btn--sm" id="jjAnd" href="#" target="_blank" rel="noopener">Google Play</a>
+          </div>
+          <ol class="jj__steps" id="jjSteps"></ol>
+        </div>
+      </div>
+      <div class="judges">
+        <div class="lrow__head"><h3>Jüri <small id="jjCount"></small></h3>
+          <div class="lrow__nav" id="judgesNav"><button type="button" data-dir="-1" aria-label="Geri"></button><button type="button" data-dir="1" aria-label="İleri"></button></div></div>
+        <div class="lrow__track" id="judgesTrack"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAKETLER ============ -->
+  <section class="sec sec--light" id="paketler">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">Paketler</p>
+          <h2 class="h2 reveal">Festival ve konaklama.<span>Tek pakette, her şey dahil.</span></h2>
+        </div>
+        <div class="head__aside reveal">
+          <p>Fiyatlar kişi başı. İkili ya da üçlü odanı seç; çiftler odasını da seçebilir.</p>
+          <div class="nights" role="radiogroup" aria-label="Gece sayısı" id="nights"></div>
+        </div>
+      </div>
+      <div class="packages" id="packages"></div>
+      <div class="passonly reveal" id="passOnly" hidden></div>
+      <details class="compare reveal">
+        <summary><span>Paketleri karşılaştır</span><i aria-hidden="true"></i></summary>
+        <div class="compare__scroll"><table class="compare__table" id="compareTable"></table></div>
+      </details>
+      <ul class="trust reveal">
+        <li><b>Güvenli ödeme</b><span>3D Secure ile kartla ödeme</span></li>
+        <li><b>Taksit imkânı</b><span>Türk kartlarına taksit seçeneği</span></li>
+        <li><b>QR kodlu e-bilet</b><span>Ödemeden hemen sonra e-postanda</span></li>
+        <li><b>Esnek iade</b><span>45 gün öncesine kadar</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ MEKÂN ============ -->
+  <section class="sec sec--white" id="mekan">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">Mekân</p>
+          <h2 class="h2 reveal"><span class="h2__plain" data-f="venue"></span><span>Ölüdeniz, Fethiye.</span></h2>
+        </div>
+        <div class="head__aside reveal">
+          <p>400 dönüm doğanın içinde; deniz, çam ormanı ve Babadağ manzarası. Festivalin her anı aynı otelde.</p>
+          <img class="venue-logo" src="assets/brand/liberty-lykia.svg" alt="Liberty Lykia" width="152" height="30">
+        </div>
+      </div>
+      <div class="map-wrap reveal">
+        <div class="map" id="map"></div>
+        <div class="zones-col">
+          <ol class="zones" id="zones"></ol>
+          <p class="map-note">Şematik harita. Gerçek yerleşim planı otelden gelince güncellenecek.</p>
+        </div>
+      </div>
+      <div class="lrow rooms reveal">
+        <div class="lrow__head"><h3>Odalar<small>Liberty Lykia</small></h3>
+          <div class="lrow__nav"><button type="button" data-dir="-1" aria-label="Önceki oda"></button><button type="button" data-dir="1" aria-label="Sonraki oda"></button></div></div>
+        <div class="lrow__track" id="roomsTrack"></div>
+      </div>
+      <div class="travel">
+        <article class="reveal"><span class="eyebrow">Ulaşım</span><h3 data-f="airport"></h3><p>Otele yaklaşık 1 saat. Kayıt sırasında isteğe bağlı gidiş-dönüş transfer ekleyebilirsin.</p></article>
+        <article class="reveal"><span class="eyebrow">Konaklama</span><h3>Her şey dahil</h3><p>Tüm yemekler ve içecekler pakete dahil. Gece partisinden sonra bile odana iki dakika.</p></article>
+        <article class="reveal"><span class="eyebrow">Ailen de gelsin</span><h3>Çocuk kulübü</h3><p>Çocuk kulübü ve çocuk plajı sayesinde sen dans ederken çocuğun da tatilin tadını çıkarır.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SSS ============ -->
+  <section class="sec sec--light" id="sss">
+    <div class="wrap faq-grid">
+      <div>
+        <p class="eyebrow reveal">SSS</p>
+        <h2 class="h2 reveal">Gelmeden önce merak ettiklerin</h2>
+        <p class="faq__more reveal">Cevabını bulamadın mı? <a class="chev" data-href="whatsapp" href="#">WhatsApp'tan yaz</a></p>
+      </div>
+      <div class="faq" id="faq"></div>
+    </div>
+  </section>
+
+  <!-- ============ KAPANIŞ ÇAĞRISI ============ -->
+  <section class="cta cta--light" id="bulten">
+    <div class="wrap">
+      <div class="cta__row">
+        <h2 class="h2">Odanı seç, kaydını yap.<span>Erken kayıt fiyatları sınırlı.</span></h2>
+        <div class="cta__btns">
+          <a class="btn btn--line" data-href="whatsapp" href="#">Soru sor <i class="ne" aria-hidden="true"></i></a>
+          <a class="btn btn--red" href="#paketler">Paketleri gör <i class="ne" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="cta__news">
+        <p>Yeni sanatçılar ve fiyat değişiklikleri önce bülten listesine gider.</p>
+        <form class="subscribe" id="subscribe">
+          <label class="sr" for="subEmail">E-posta adresin</label>
+          <input id="subEmail" type="email" placeholder="ornek@mail.com" required autocomplete="email">
+          <button class="btn btn--dark btn--sm" type="submit">Kaydol</button>
+        </form>
+        <p class="band__fine" id="subNote">Ayda en fazla iki e-posta.</p>
+        <p class="band__ok" id="subOk" hidden>Listedesin. Görüşmek üzere Ölüdeniz'de.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__row">
+    <span class="lockup lockup--light"><img class="lockup__mark" src="assets/brand/zy-orange.svg" alt="" width="52" height="24"><span class="lockup__text">ZAYA<span>DANCE HOLIDAY</span></span></span>
+    <nav class="footer__links" aria-label="Alt menü">
+      <a data-href="instagram" href="#">Instagram</a>
+      <a data-href="email" href="#">E-posta</a>
+      <a href="#">KVKK</a>
+      <a href="#">Satış sözleşmesi</a>
+      <a href="#">İade koşulları</a>
+    </nav>
+    <a class="footer__family" href="https://zayaevents.com.tr" target="_blank" rel="noopener">Bir Zaya Events organizasyonu <i class="ne" aria-hidden="true"></i></a>
+  </div>
+  <div class="wrap footer__bottom"><span>© 2027 Zaya Dance Holiday</span><span><span data-f="dates"></span> · <span data-f="venue"></span></span></div>
+</footer>
+
+<!-- Soru sor butonu -->
+<a class="ask" data-href="whatsapp" href="#" aria-label="WhatsApp'tan soru sor">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18.5 5.2 15A7.5 7.5 0 1 1 9 18.6Z"/><path d="M9 10.5h6M9 13.5h4"/></svg>
+  <span>Soru sor</span>
+</a>
+
+<!-- Mobil sabit bilet çubuğu -->
+<div class="dock" id="dock">
+  <div><small>Paketler kişi başı</small><b id="dockPrice"></b></div>
+  <a href="#paketler" class="btn btn--red btn--sm">Paketleri gör</a>
+</div>
+
+<!-- Sanatçı detay penceresi -->
+<div class="sheet" id="artistSheet" hidden>
+  <div class="sheet__backdrop" data-sheet-close></div>
+  <div class="sheet__panel sheet__panel--artist" role="dialog" aria-modal="true" aria-labelledby="asName">
+    <button class="modal__close" data-sheet-close aria-label="Kapat"></button>
+    <div class="as__photo" id="asPhoto"></div>
+    <div class="as__info">
+      <div class="as__details">
+      <p class="eyebrow" id="asTier"></p>
+      <h3 id="asName"></h3>
+      <p class="as__meta" id="asMeta"></p>
+      <p class="as__bio" id="asBio"></p>
+      </div>
+      <a class="chev as__instagram" id="asInsta" target="_blank" rel="noopener noreferrer" hidden>Instagram profili</a>
+    </div>
+  </div>
+</div>
+
+<!-- Tüm kadro penceresi -->
+<div class="sheet" id="allSheet" hidden>
+  <div class="sheet__backdrop" data-sheet-close></div>
+  <div class="sheet__panel sheet__panel--all" role="dialog" aria-modal="true" aria-labelledby="allTitle">
+    <button class="modal__close" data-sheet-close aria-label="Kapat"></button>
+    <h3 id="allTitle">Tüm kadro</h3>
+    <label class="search"><span class="sr">Sanatçı ara</span><input id="allSearch" type="search" placeholder="İsim, okul veya ülke ara" autocomplete="off"></label>
+    <div class="chips" id="allChips"></div>
+    <div class="allgrid" id="allGrid"></div>
+    <p class="allgrid__empty" id="allEmpty" hidden>Bu seçimle eşleşen kayıt yok.</p>
+  </div>
+</div>
+
+<!-- Kayıt ve demo ödeme penceresi -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal__close" data-close aria-label="Kapat"></button>
+    <ol class="msteps" aria-label="Adımlar"><li class="is-on">Bilgiler</li><li>Ödeme</li><li>Bilet</li></ol>
+
+    <!-- 1: bilgiler -->
+    <div id="step1">
+      <h3 id="mTitle">Sea View</h3>
+      <p class="modal__sub" id="mSub"></p>
+      <form id="regForm" novalidate>
+        <div class="fields">
+          <label class="field"><span id="mNameL">Ad Soyad</span><input name="name" required autocomplete="name"></label>
+          <label class="field"><span>E-posta</span><input name="email" type="email" required autocomplete="email"></label>
+          <label class="field"><span>Kişi sayısı</span>
+            <select name="people"><option value="1">1 kişi</option><option value="2" selected>2 kişi</option><option value="3">3 kişi</option><option value="4">4 kişi</option></select>
+          </label>
+          <label class="field"><span>Referans / indirim kodu</span><input name="code" placeholder="Örn. ZAFER10" autocomplete="off" autocapitalize="characters"><small class="field__msg" id="mCodeMsg"></small></label>
+        </div>
+        <div class="fields names" id="mNames"></div>
+        <p class="modal__note" id="mNote" hidden></p>
+        <label class="check" id="mTrBox"><input type="checkbox" name="transfer"><span>Havalimanı transferi istiyorum <b>(Dalaman, gidiş-dönüş)</b> <small id="mTrPrice"></small></span></label>
+        <p class="form-err" id="formErr" hidden>Lütfen adını ve geçerli bir e-posta adresi yaz.</p>
+        <div class="modal__total"><span>Toplam <small id="mCalc"></small></span><b id="mTotal"></b></div>
+        <button class="btn btn--sun btn--block" type="submit">Ödeme planına geç <i class="ne" aria-hidden="true"></i></button>
+        <p class="modal__fine">Henüz ödeme alınmaz · Bir sonraki adımda planını seçersin</p>
+      </form>
+    </div>
+
+    <!-- 2: ödeme planı + demo kart -->
+    <div id="stepPay" hidden>
+      <h3>Ödeme planı</h3>
+      <p class="modal__sub" id="payFor"></p>
+      <div class="plans" id="plans" role="radiogroup" aria-label="Ödeme planı"></div>
+      <ul class="paysched" id="paySched"></ul>
+      <div class="demo-note"><b>Demo mod</b> Bu ekran ödeme sistemini göstermek içindir; kart alanları örnek bilgiyle dolu ve değiştirilemez. Gerçek kart bilgisi girilmez.</div>
+      <div class="ccard" aria-hidden="true">
+        <span class="ccard__chip"></span><span class="ccard__brand">DEMO</span>
+        <span class="ccard__no">4242 4242 4242 4242</span>
+        <span class="ccard__row"><span id="ccName">AD SOYAD</span><span>12/29</span></span>
+      </div>
+      <div class="fields fields--card">
+        <label class="field field--wide"><span>Kart numarası</span><input value="4242 4242 4242 4242" readonly tabindex="-1"></label>
+        <label class="field"><span>Son kullanma</span><input value="12/29" readonly tabindex="-1"></label>
+        <label class="field"><span>CVC</span><input value="•••" readonly tabindex="-1"></label>
+      </div>
+      <div class="modal__total"><span>Bugün ödenecek <small id="payNowCalc"></small></span><b id="payNow"></b></div>
+      <button class="btn btn--sun btn--block" id="payBtn" type="button">Öde</button>
+      <button class="btn btn--line btn--block back" id="payBack" type="button">Geri</button>
+      <p class="modal__fine">3D Secure · 256-bit SSL · iyzico altyapısı (demo)</p>
+    </div>
+
+    <!-- 3: QR bilet -->
+    <div id="step2" hidden>
+      <h3>Görüşmek üzere Ölüdeniz'de.</h3>
+      <p class="modal__sub" id="doneText"></p>
+      <div class="eticket" id="eticket"></div>
+      <div class="eticket__btns">
+        <button class="btn btn--line btn--sm" type="button" id="tCal">Takvime ekle</button>
+        <button class="btn btn--dark btn--sm" type="button" data-close>Tamam</button>
+      </div>
+      <p class="modal__demo">Demo: gerçek sistemde bu bilet e-postaya da gönderilir, kapıda QR okutularak bileklik verilir.</p>
+    </div>
+  </div>
+</div>
+
+<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="content.js?v=1796306047"></script>
+<script src="script.js?v=1796305398"></script>
+</body>
+</html>
