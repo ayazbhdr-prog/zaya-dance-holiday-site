@@ -20,16 +20,16 @@ window.ZAYA = {
 
   stats: [
     { value: "4", label: "Gün" },
-    { value: "44", label: "Workshop" },
     { value: "4", label: "Tema gecesi" },
-    { value: "35+", label: "Sanatçı" },
+    { value: "36", label: "Eğitmen" },
+    { value: "6", label: "DJ" },
   ],
 
   styles: ["Bachata", "Bachatazouk", "Lady Style", "Salsa", "Kizomba", "Zouk"],
 
   // Bir festival günü: fotoğraflı zaman çizelgesi (img: assets/img altındaki görsel)
   day: [
-    { time: "10:30", label: "Workshop", text: "Cam salonlarda, Ölüdeniz manzarasına karşı dünyanın en iyi eğitmenleriyle dersler.", img: "assets/img/tl2-workshop.jpg" },
+    { time: "10:30", label: "Workshop", text: "Cam salonlarda, Ölüdeniz manzarasına karşı Türkiye'den ve yurt dışından eğitmenlerle dersler.", img: "assets/img/tl2-workshop.jpg" },
     { time: "15:00", label: "Havuz & plaj", text: "Öğleden sonra panoramik havuzlar ve turkuaz plaj. Pool party ve beach social.", img: "assets/img/tl2-plaj.jpg" },
     { time: "19:00", label: "Gün batımı", text: "Güneş Babadağ'ın ardından batarken deniz kenarında sunset social.", img: "assets/img/tl2-sunset.jpg" },
     { time: "22:30", label: "Gece partisi", text: "Balo salonlarında dünyaca ünlü DJ'lerle sabaha kadar sosyal dans.", img: "assets/img/tl2-party.jpg" },
@@ -141,14 +141,14 @@ window.ZAYA = {
     { name: "Umut & Berna", tier: "artist", styles: ["Bachata"], origin: "", photo: "assets/artists/j-kristina.webp" },
     { name: "Yasin & Merve", tier: "artist", styles: ["Bachatazouk"], origin: "", photo: "assets/artists/j-aza-salazar.webp" },
     { name: "Yağmur Uysak", tier: "artist", styles: ["Lady Style"], origin: "", photo: "assets/artists/j-marvin-ramos.webp" },
-    { name: "Ali", tier: "artist", styles: [], origin: "", headroom: 0, photo: "assets/artists/ali.jpg" },
-    { name: "Can & Betül", tier: "artist", styles: [], origin: "", headroom: 12, photo: "assets/artists/can-betul.jpg" },
+    { name: "Ali", tier: "artist", styles: ["Salsa"], origin: "", headroom: 0, photo: "assets/artists/ali.jpg" },
+    { name: "Can & Betül", tier: "artist", styles: ["Bachata"], origin: "", headroom: 12, photo: "assets/artists/can-betul.jpg" },
     // DEMO: DJ'ler (fotoğraflar temsili)
-    { name: "DJ Mertcan", tier: "dj", styles: ["Bachata · Kizomba"], origin: "", photo: "assets/artists/j-andreas-katrina.webp" },
-    { name: "DJ Selin", tier: "dj", styles: ["Bachata · Kizomba"], origin: "", photo: "assets/artists/j-nervin-miereia.webp" },
-    { name: "DJ Kaan", tier: "dj", styles: ["Bachata · Kizomba"], origin: "", photo: "assets/artists/j-andrea-silvia.webp" },
-    { name: "DJ Elif", tier: "dj", styles: ["Bachata · Kizomba"], origin: "", photo: "assets/artists/sanatci-01.jpg" },
-    { name: "DJ Bora", tier: "dj", styles: ["Bachata · Kizomba"], origin: "", photo: "assets/artists/sanatci-02.jpg" },
+    { name: "DJ Mertcan", tier: "dj", styles: ["Salsa · Bachata"], origin: "", photo: "assets/artists/j-andreas-katrina.webp" },
+    { name: "DJ Selin", tier: "dj", styles: ["Kizomba · Urban Kiz"], origin: "", photo: "assets/artists/j-nervin-miereia.webp" },
+    { name: "DJ Kaan", tier: "dj", styles: ["Bachata"], origin: "", photo: "assets/artists/j-andrea-silvia.webp" },
+    { name: "DJ Elif", tier: "dj", styles: ["Zouk"], origin: "", photo: "assets/artists/sanatci-01.jpg" },
+    { name: "DJ Bora", tier: "dj", styles: ["Salsa · Timba"], origin: "", photo: "assets/artists/sanatci-02.jpg" },
     { name: "DJ Nil", tier: "dj", styles: ["Bachata · Kizomba"], origin: "", photo: "assets/artists/sanatci-03.jpg" },
     { name: "Yakında açıklanacak", tier: "surprise", styles: [], origin: "", photo: "assets/artists/sanatci-02.jpg" },
     { name: "Yakında açıklanacak", tier: "surprise", styles: [], origin: "", photo: "assets/artists/sanatci-03.jpg" },

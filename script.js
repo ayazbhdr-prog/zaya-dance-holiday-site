@@ -134,7 +134,7 @@
       <ul class="schools">${SCH.map((o) => `<li><b>${esc(o.name)}</b><span>${esc(o.city)}</span></li>`).join("")}</ul></div>` : "");
   const judges = ART.filter((a) => a.tier === "headliner");
   if ($("#judgesTrack")) {
-    $("#judgesTrack").innerHTML = judges.map((a, k) => `<button class="acard jcard" type="button" data-a="${a.i}"><span class="acard__arch" style="--c1:${BG[a.i % BG.length]}">${photo(a)}<em class="jcard__no">${String(k + 1).padStart(2, "0")}</em></span><b class="acard__name">${esc(a.name)}</b></button>`).join("");
+    $("#judgesTrack").innerHTML = judges.map((a, k) => `<button class="acard jcard" type="button" data-a="${a.i}"><span class="acard__arch" style="--c1:${BG[a.i % BG.length]}">${photo(a)}</span><b class="acard__name">${esc(a.name)}</b></button>`).join("");
     $("#jjCount").textContent = judges.length;
   }
   $("#artistCount").textContent = `(${ART.filter((a) => a.tier !== "surprise").length})`;
@@ -330,7 +330,7 @@
   /* Latin Nights */
   if ($("#nightCards") && D.parties) $("#nightCards").innerHTML = [...D.parties, ...D.parties].map((n, i) => `<article class="ncard swiper-slide reveal${i >= D.parties.length ? " ncard--dup" : ""}" style="--nc:${esc(n.color)};transition-delay:${i * 80}ms">${n.img ? `<img class="ncard__img" src="${esc(n.img)}" alt="${esc(n.name.join(" "))} dress code afişi" loading="lazy" decoding="async">` : ""}
       <p class="ncard__day">${esc(n.day)}</p><h3>${esc(n.name[0])}<span>${esc(n.name[1])}</span></h3>
-      <p class="ncard__k">Dress code</p><p class="ncard__dress">${esc(n.dress)}</p><p class="ncard__motto">${esc(n.motto)}</p></article>`).join("");
+      <p class="ncard__k" lang="en">Dress code</p><p class="ncard__dress">${esc(n.dress)}</p><p class="ncard__motto">${esc(n.motto)}</p></article>`).join("");
   // mobilde: sonsuz yatay kaydırma
   if ($("#nightSw") && window.Swiper) {
     const mq = window.matchMedia("(max-width: 860px)"); let nsw = null;
@@ -377,7 +377,7 @@
       <div class="pkg__price"><b data-price="${i}"></b><span>/ kişi · <em data-nlabel></em></span></div>
       <ul>${p.features.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
       <div class="pkg__perf" aria-hidden="true"></div>
-      <div class="pkg__stub"><span class="pkg__stub-k">Zaya Dance Holiday · ${esc(p.name)}</span><button class="btn ${p.featured ? "btn--sun" : "btn--line"} btn--block" data-pkg="${i}">Bu paketi seç</button></div>
+      <div class="pkg__stub"><span class="pkg__stub-k"><span lang="en">Zaya Dance Holiday</span> · ${esc(p.name)}</span><button class="btn ${p.featured ? "btn--sun" : "btn--line"} btn--block" data-pkg="${i}">Bu paketi seç</button></div>
     </article>`)
     .join("");
   const po = D.passOnly;
