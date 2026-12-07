@@ -1335,3 +1335,7 @@ div.hero__place { cursor: default; pointer-events: none; }
 /* satır başlıklarında sayı yok; telefonda oklar yok (parmakla kaydırılıyor) */
 .lrow__head h3 small { display: none; }
 @media (max-width: 760px), (hover: none) { .lrow__nav { display: none !important; } }
+
+/* 7 Aralık: mobilde alt şerit telif satırını örtmesin, bilet kodu tek satır */
+@media (max-width: 860px) { .footer { padding-bottom: 110px; } }
+.eticket__stub b { white-space: nowrap; }
