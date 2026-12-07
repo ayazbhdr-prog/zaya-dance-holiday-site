@@ -1339,3 +1339,22 @@ div.hero__place { cursor: default; pointer-events: none; }
 /* 7 Aralık: mobilde alt şerit telif satırını örtmesin, bilet kodu tek satır */
 @media (max-width: 860px) { .footer { padding-bottom: 110px; } }
 .eticket__stub b { white-space: nowrap; }
+
+/* 7 Aralık: tam ekran ikonu */
+.rc__open { display: grid; place-items: center; width: 34px; height: 34px; padding: 0; }
+
+/* 7 Aralık: jury düzeltmeleri */
+.skip { position: fixed; left: 12px; top: -60px; z-index: 200; background: var(--teal); color: #fff; padding: 10px 16px; border-radius: 999px; font-weight: 600; font-size: 14px; transition: top .2s; }
+.skip:focus { top: 12px; }
+main:focus { outline: none; }
+.chev--btn:focus-visible, #roomsTrack:focus-visible { outline: 2px solid var(--teal); outline-offset: 4px; border-radius: 6px; }
+.tl__step { transition: color .3s, transform .3s var(--ease); }
+.tl__step:not(.is-on):hover { transform: translateY(-3px); }
+.tl__step:not(.is-on):hover i { width: 28px; transition: width .3s var(--ease); }
+.tl__step:not(.is-on):hover b { color: #fff; }
+@media (max-width: 860px) { .ask { bottom: 96px; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .tl__step:not(.is-on):hover { transform: none; }
+}
+.act img { height: auto; }

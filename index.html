@@ -24,9 +24,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
-  <link rel="stylesheet" href="styles.css?v=1796643659">
+  <link rel="stylesheet" href="styles.css?v=1796651349">
 </head>
 <body>
+<a class="skip" href="#main">İçeriğe geç</a>
 
 <header class="nav" id="nav">
   <div class="wrap nav__inner">
@@ -44,7 +45,7 @@
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <!-- ============ GİRİŞ ============ -->
   <section class="hero" id="top">
     <video class="hero__bg" id="heroBg" autoplay muted loop playsinline preload="auto" poster="assets/img/festival-hero-poster.jpg" aria-hidden="true">
@@ -200,11 +201,11 @@
         <div class="head__aside reveal"><p>Programda havuz partileri, voleybol ve futbol da var. Takımınla gelebilir ya da tek başına başvurabilirsin.</p></div>
       </div>
       <div class="acts__grid">
-        <article class="act reveal"><img src="assets/img/pool-party.webp" alt="Pool Party afişi" loading="lazy" decoding="async">
+        <article class="act reveal"><img src="assets/img/pool-party.webp" width="720" height="1274" alt="Pool Party afişi" loading="lazy" decoding="async">
           <div class="act__body"><p class="act__k">Havuz başında</p><h3>Pool Parties</h3><p>DJ havuz başında, dans suyun kenarında. Gündüzleri güneşin altında sosyal dans.</p></div></article>
-        <article class="act reveal" style="transition-delay:80ms"><img src="assets/img/volleyball.webp?v=1202215928" alt="Voleybol turnuvası afişi" loading="lazy" decoding="async">
+        <article class="act reveal" style="transition-delay:80ms"><img src="assets/img/volleyball.webp?v=1202215928" width="900" height="1592" alt="Voleybol turnuvası afişi" loading="lazy" decoding="async">
           <div class="act__body"><p class="act__k">5 kişilik takımlar</p><h3>Voleybol turnuvası</h3><p>Plajda, gün batımına karşı. Maç günü ve saati duyurulacak.</p><a class="btn btn--line btn--sm" data-href="whatsapp" href="#">Takım kaydı</a></div></article>
-        <article class="act reveal" style="transition-delay:160ms"><img src="assets/img/football.webp?v=1202215928" alt="Futbol turnuvası afişi" loading="lazy" decoding="async">
+        <article class="act reveal" style="transition-delay:160ms"><img src="assets/img/football.webp?v=1202215928" width="900" height="1592" alt="Futbol turnuvası afişi" loading="lazy" decoding="async">
           <div class="act__body"><p class="act__k">6 kişilik takımlar</p><h3>Futbol turnuvası</h3><p>Otelin halı sahasında, akşam ışıkları altında. Maç günü ve saati duyurulacak.</p><a class="btn btn--line btn--sm" data-href="whatsapp" href="#">Takım kaydı</a></div></article>
       </div>
     </div>
@@ -289,7 +290,7 @@
       <div class="lrow rooms reveal">
         <div class="lrow__head"><h3>Odalar<small>Liberty Lykia</small></h3>
           <div class="lrow__nav"><button type="button" data-dir="-1" aria-label="Önceki oda"></button><button type="button" data-dir="1" aria-label="Sonraki oda"></button></div></div>
-        <div class="lrow__track" id="roomsTrack"></div>
+        <div class="lrow__track" id="roomsTrack" tabindex="0" role="region" aria-label="Odalar"></div>
       </div>
       <div class="travel">
         <article class="reveal"><span class="eyebrow">Ulaşım</span><h3 data-f="airport"></h3><p>Otele yaklaşık 1 saat. Kayıt sırasında isteğe bağlı gidiş-dönüş transfer ekleyebilirsin.</p></article>
@@ -461,7 +462,7 @@
 </div>
 
 <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-<script src="content.js?v=1796642953"></script>
-<script src="script.js?v=1796642953"></script>
+<script src="content.js?v=1796651319"></script>
+<script src="script.js?v=1796651319"></script>
 </body>
 </html>

@@ -23,6 +23,7 @@
 
   /* ---------- giriş: bulanık zemin videosu öndeki videoyla aynı karede kalsın ---------- */
   const hBg = $("#heroBg"), hReel = $("#heroReel");
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) [hBg, hReel].forEach((v) => { if (v) { v.removeAttribute("autoplay"); v.pause(); } });
   if (hBg && hReel) setInterval(() => {
     if (!hReel.paused && Math.abs(hBg.currentTime - hReel.currentTime) > 0.25) hBg.currentTime = hReel.currentTime;
   }, 1000);
@@ -743,7 +744,7 @@
           <video playsinline muted preload="none" data-src="${esc(r.src)}"></video>
           <span class="rc__bar"><i></i></span><span class="rl__spin" aria-hidden="true"></span>
           <div class="rc__side">${likeHTML(r)}<button class="rl__sound" type="button" aria-pressed="false" aria-label="Sesi aç"><i aria-hidden="true"></i></button></div>
-          <span class="rc__open" aria-hidden="true">Tam ekran</span>
+          <span class="rc__open" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
         </div>
         <figcaption><b>${esc(r.title)}</b>${handlesHTML(r)}</figcaption>
       </figure>`).join("");
