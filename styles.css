@@ -1358,3 +1358,6 @@ main:focus { outline: none; }
   .tl__step:not(.is-on):hover { transform: none; }
 }
 .act img { height: auto; }
+
+/* 8 Aralık: girişteki konum ikonu kaldırıldı */
+.hero__place i { display: none; }
