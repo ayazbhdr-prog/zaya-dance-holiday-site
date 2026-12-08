@@ -12,7 +12,7 @@ window.ZAYA = {
     place: "Ölüdeniz · Fethiye",
     venue: "Liberty Lykia",
     airport: "Dalaman Havalimanı",
-    instagram: "#",
+    instagram: "https://www.instagram.com/zayadancefest/",
     whatsapp: "#",
     email: "info@zayafestival.com",
     currency: "€",
@@ -21,7 +21,7 @@ window.ZAYA = {
   stats: [
     { value: "4", label: "Gün" },
     { value: "4", label: "Tema gecesi" },
-    { value: "36", label: "Eğitmen" },
+    { value: "36", label: "Sanatçı & Eğitmen" },
     { value: "6", label: "DJ" },
   ],
 
@@ -304,7 +304,7 @@ window.ZAYA = {
         { label: "Jakuzili", room: "Çiftlere özel · jakuzili, deniz manzaralı oda", img: "assets/img/rooms/deluxe-deniz-manzarali-jakuzili-oda.jpg", add: 120 },
       ],
       price: { 3: 449, 4: 559 },
-      features: ["Full festival pass", "Her şey dahil konaklama", "Odanızı seçin: standart, sea view, jakuzili", "Havalimanı transferi isteğe bağlı"],
+      features: ["Full festival pass", "Her şey dahil konaklama", "Odanı seç: standart, sea view, jakuzili", "Havalimanı transferi isteğe bağlı"],
     },
   ],
   // Referans kodları: kodu giren %10 indirim alır, bilette "Referans" olarak dansçının adı görünür.

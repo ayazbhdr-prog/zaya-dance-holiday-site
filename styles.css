@@ -1361,3 +1361,13 @@ main:focus { outline: none; }
 
 /* 8 Aralık: girişteki konum ikonu kaldırıldı */
 .hero__place i { display: none; }
+
+/* 8 Aralık: "Yakında" bildirimi */
+.soon { position: fixed; left: 50%; bottom: 110px; z-index: 210; margin: 0; transform: translate(-50%, 8px); background: #1d1d1f; color: #fff; padding: 11px 18px; border-radius: 999px; font-size: 14px; font-weight: 600; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s var(--ease); }
+.soon.is-on { opacity: 1; transform: translate(-50%, 0); }
+
+/* 8 Aralık: mobil menü tam opak */
+@media (max-width: 860px) { .nav__links { background: #08090b; } }
+
+/* 8 Aralık: Üçlü Oda ikincil metin kontrastı */
+.pkg--featured .pkg__room, .pkg--featured .pkg__stub-k, .pkg--featured .pkg__price span { color: #b4b4ba; }

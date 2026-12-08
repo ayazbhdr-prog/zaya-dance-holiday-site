@@ -11,6 +11,14 @@
   $$("[data-href]").forEach((el) => {
     const k = el.dataset.href;
     el.href = k === "email" ? "mailto:" + F.email : F[k] || "#";
+    if (/^https?:/.test(el.getAttribute("href"))) { el.target = "_blank"; el.rel = "noopener"; }
+  });
+  let soonT = 0;
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest('a[href="#"]')) return;
+    e.preventDefault();
+    const t = $("#soon"); t.textContent = "Yakında açılacak."; t.classList.add("is-on");
+    clearTimeout(soonT); soonT = setTimeout(() => { t.classList.remove("is-on"); t.textContent = ""; }, 2200);
   });
 
   /* ---------- giriş manzarası: çam ağaçları ---------- */
@@ -248,7 +256,7 @@
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && $$(".sheet").some((x) => !x.hidden)) closeSheets(); });
 
   // tüm sanatçılar: arama + filtre
-  const CHIPS = [["all", "Tümü"], ...groups];
+  const CHIPS = [["all", "Tümü"], ...groups.filter(([k]) => k !== "school" || SCH.length)];
   let chip = "all";
   $("#allChips").innerHTML = CHIPS.map(([k, l]) => `<button type="button" data-chip="${esc(k)}" class="${k === "all" ? "is-on" : ""}">${esc(l)}</button>`).join("");
   $("#allChips").addEventListener("click", (e) => {
@@ -600,7 +608,7 @@
     if (p) {
       const pk = D.packages[+p.dataset.pkg], card = p.closest(".pkg");
       const ri = +p.dataset.pkg, rr = roomOf(ri);
-      const go = () => openModal({ name: pk.name, sub: `${rr.room} · ${nights} gece, her şey dahil`, unit: priceOf(ri), nights, min: pk.min, max: pk.max, match: pk.match, transfer: pk.transfer });
+      const go = () => openModal({ name: pk.name, room: rr.room, sub: `${rr.room} · ${nights} gece, her şey dahil`, unit: priceOf(ri), nights, min: pk.min, max: pk.max, match: pk.match, transfer: pk.transfer });
       if (card && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         card.classList.remove("is-torn"); void card.offsetWidth; card.classList.add("is-tearing");
         setTimeout(go, 620);
@@ -681,8 +689,10 @@
           <div><dt>Tarih</dt><dd>${esc(F.dates)}</dd></div>
           <div><dt>Kişi</dt><dd>${current.people}${current.nights ? ` · ${current.nights} gece` : ""}</dd></div>
           <div><dt>Mekân</dt><dd>${esc(F.venue)}</dd></div>
+          ${current.room ? `<div><dt>Oda</dt><dd>${esc(current.room)}</dd></div>` : ""}
           ${reg.transfer ? `<div><dt>Transfer</dt><dd>Dalaman, gidiş-dönüş</dd></div>` : ""}
           ${current.ref ? `<div><dt>Referans</dt><dd>${esc(current.ref.name)}</dd></div>` : ""}
+          <div><dt>Toplam</dt><dd>${money(current.total)}</dd></div>
           <div><dt>Ödeme</dt><dd>${esc(planText)}</dd></div>
         </dl>
       </div>
